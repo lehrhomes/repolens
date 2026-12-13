@@ -32,7 +32,7 @@ and where the code is getting hard to maintain.
 Requires Python 3.11+.
 
 ```bash
-git clone https://github.com/OWNER/repolens.git
+git clone https://github.com/lehrhomes/repolens.git
 cd repolens
 python3 -m venv .venv
 .venv/bin/pip install -e "core[dev]"      # Windows: .venv\Scripts\pip
