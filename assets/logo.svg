@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="RepoLens Logo">
+  <defs>
+    <linearGradient id="rl-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171B24"/>
+      <stop offset="100%" stop-color="#0D0F14"/>
+    </linearGradient>
+    <linearGradient id="rl-accent" x1="16" y1="16" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="rl-ring" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#rl-bg)" stroke="#252B38" stroke-width="1.5"/>
+  <!-- Outer optical lens ring -->
+  <circle cx="30" cy="30" r="16.5" stroke="url(#rl-ring)" stroke-width="2"/>
+  <!-- Subtle lens handle -->
+  <path d="M42.2 42.2L51 51" stroke="url(#rl-accent)" stroke-width="3" stroke-linecap="round"/>
+  <!-- Dependency graph inside the lens -->
+  <path d="M24 24.5L35.5 22.5M24 24.5L32.5 36.5M35.5 22.5L32.5 36.5" stroke="#475569" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M24 24.5L35.5 22.5" stroke="url(#rl-accent)" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="24" cy="24.5" r="3.4" fill="#0D0F14" stroke="#60A5FA" stroke-width="2"/>
+  <circle cx="35.5" cy="22.5" r="3" fill="#818CF8"/>
+  <circle cx="32.5" cy="36.5" r="3" fill="#0D0F14" stroke="#94A3B8" stroke-width="1.8"/>
+</svg>
